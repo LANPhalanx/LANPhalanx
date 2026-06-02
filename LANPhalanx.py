@@ -34,7 +34,7 @@ def monitor():
     target_ip = "192.168.1.1/24" 
     
     print("\n" + "="*60)
-    print("🛡️  NETSENTRY v1.0 — ACTIVATED!")
+    print("🛡️  LANPhalanx v1.0 — ACTIVATED!")
     print("Status: Scanning and protecting the Wi-Fi network...")
     print("="*60)
     
